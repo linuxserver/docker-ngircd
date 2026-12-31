@@ -67,6 +67,7 @@ init_diagram: |
   "ngircd:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "31.12.26:", desc: "Rebase to Alpine 3.25."}
   - {date: "14.10.24:", desc: "Rebase to Alpine 3.22."}
   - {date: "27.06.24:", desc: "Rebase to Alpine 3.20."}
   - {date: "20.03.24:", desc: "Rebase to Alpine 3.19."}

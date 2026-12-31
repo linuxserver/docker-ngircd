@@ -273,6 +273,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **31.12.26:** - Rebase to Alpine 3.25.
 * **14.10.24:** - Rebase to Alpine 3.22.
 * **27.06.24:** - Rebase to Alpine 3.20.
 * **20.03.24:** - Rebase to Alpine 3.19.
